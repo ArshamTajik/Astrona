@@ -13,7 +13,7 @@ At its core, Astrona brings together two major interests:
 
 > **Music × Programming**
 >
-> ### 🔴 Under the Hood — Astrona's Technology
+🔴 Under the Hood — Astrona's Technology
 
 🧠 **Python is the heart of Astrona.** Its core engine and audio analysis system are built with Python, powering the intelligence behind the platform.
 
