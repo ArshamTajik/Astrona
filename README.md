@@ -12,6 +12,14 @@ The project was created to explore how musical and audio information can be tran
 At its core, Astrona brings together two major interests:
 
 > **Music × Programming**
+>
+> ### 🔴 Under the Hood — Astrona's Technology
+
+🧠 **Python is the heart of Astrona.** Its core engine and audio analysis system are built with Python, powering the intelligence behind the platform.
+
+⚙️ **Built with a combination of technologies:** JavaScript, HTML, and CSS support the web interface and frontend, while C++ and other technologies can be used for performance-critical components when needed.
+
+🚀 **One vision, multiple technologies** — bringing audio analysis, software engineering, and web technology together in one platform.
 
 ---
 
